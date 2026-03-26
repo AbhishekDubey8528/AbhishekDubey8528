@@ -20,11 +20,9 @@
 ---
 
 ## 🛠 Tech Stack
-💻 **Languages:** C++, JavaScript  
-🌐 **Frontend:** React, Next.js, Tailwind CSS  
-🛠 **Backend:** Node.js, Express  
-🗄 **Database:** MongoDB, PostgreSQL  
-⚙️ **Tools:** Git, GitHub, Docker  
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,js,react,nextjs,nodejs,express,mongodb,postgres,tailwind,git,docker" />
+</p>
 
 ---
 
@@ -37,17 +35,10 @@
 
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AbhishekDubey8528&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbhishekDubey8528&theme=tokyonight" />
-</p>
-
----
-
 ## 🧠 LeetCode
-- ✅ Solved **300+ Problems**
-- 📈 Focus on **DSA & Problem Solving**
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME" />
+</p>
 
 ---
 
@@ -58,8 +49,16 @@
 
 ---
 
+## 💼 Open for Opportunities
+- 🚀 Software Developer Intern / Full-Time
+- 💻 Full Stack / Backend Roles
+- 📍 India  
+
+📧 Email: abhishekdubey200412@gmail.com  
+
+---
+
 ## 📫 Connect with Me
-- 📧 Email: abhishekdubey200412@gmail.com  
 - 💼 LinkedIn: https://www.linkedin.com/in/abhishek-dubey85  
 - 🐙 GitHub: https://github.com/AbhishekDubey8528  
 
