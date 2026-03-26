@@ -37,7 +37,7 @@
 
 ## 🧠 LeetCode
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME" />
+  <img src="https://leetcard.jacoblin.cool/abhishekdubey200412" />
 </p>
 
 ---
